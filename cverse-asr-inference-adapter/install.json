@@ -1,0 +1,22 @@
+{
+  "$schema": "https://capsule-registry.pages.dev/schemas/install.v1.json",
+  "files": [
+    {
+      "from": "src/inference/plugins/asr/__init__.py",
+      "to": "plugins/asr/__init__.py"
+    },
+    {
+      "from": "src/inference/plugins/asr/base.py",
+      "to": "plugins/asr/base.py"
+    },
+    {
+      "from": "src/inference/plugins/asr/qwen_asr_plugin.py",
+      "to": "plugins/asr/qwen_asr_plugin.py"
+    },
+    {
+      "from": "src/inference/plugins/asr/whisper_plugin.py",
+      "to": "plugins/asr/whisper_plugin.py"
+    }
+  ],
+  "env_required": []
+}

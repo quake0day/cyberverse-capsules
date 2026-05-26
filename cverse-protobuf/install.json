@@ -1,0 +1,146 @@
+{
+  "$schema": "https://capsule-registry.pages.dev/schemas/install.v1.json",
+  "files": [
+    {
+      "from": "src/proto/asr.proto",
+      "to": "proto/asr.proto"
+    },
+    {
+      "from": "src/proto/avatar.proto",
+      "to": "proto/avatar.proto"
+    },
+    {
+      "from": "src/proto/common.proto",
+      "to": "proto/common.proto"
+    },
+    {
+      "from": "src/proto/llm.proto",
+      "to": "proto/llm.proto"
+    },
+    {
+      "from": "src/proto/rag.proto",
+      "to": "proto/rag.proto"
+    },
+    {
+      "from": "src/proto/tts.proto",
+      "to": "proto/tts.proto"
+    },
+    {
+      "from": "src/proto/voice_llm.proto",
+      "to": "proto/voice_llm.proto"
+    },
+    {
+      "from": "src/server/internal/pb/asr.pb.go",
+      "to": "go/pb/asr.pb.go"
+    },
+    {
+      "from": "src/server/internal/pb/asr_grpc.pb.go",
+      "to": "go/pb/asr_grpc.pb.go"
+    },
+    {
+      "from": "src/server/internal/pb/avatar.pb.go",
+      "to": "go/pb/avatar.pb.go"
+    },
+    {
+      "from": "src/server/internal/pb/avatar_grpc.pb.go",
+      "to": "go/pb/avatar_grpc.pb.go"
+    },
+    {
+      "from": "src/server/internal/pb/common.pb.go",
+      "to": "go/pb/common.pb.go"
+    },
+    {
+      "from": "src/server/internal/pb/llm.pb.go",
+      "to": "go/pb/llm.pb.go"
+    },
+    {
+      "from": "src/server/internal/pb/llm_grpc.pb.go",
+      "to": "go/pb/llm_grpc.pb.go"
+    },
+    {
+      "from": "src/server/internal/pb/rag.pb.go",
+      "to": "go/pb/rag.pb.go"
+    },
+    {
+      "from": "src/server/internal/pb/rag_grpc.pb.go",
+      "to": "go/pb/rag_grpc.pb.go"
+    },
+    {
+      "from": "src/server/internal/pb/tts.pb.go",
+      "to": "go/pb/tts.pb.go"
+    },
+    {
+      "from": "src/server/internal/pb/tts_grpc.pb.go",
+      "to": "go/pb/tts_grpc.pb.go"
+    },
+    {
+      "from": "src/server/internal/pb/voice_llm.pb.go",
+      "to": "go/pb/voice_llm.pb.go"
+    },
+    {
+      "from": "src/server/internal/pb/voice_llm_grpc.pb.go",
+      "to": "go/pb/voice_llm_grpc.pb.go"
+    },
+    {
+      "from": "src/inference/generated/__init__.py",
+      "to": "python/generated/__init__.py"
+    },
+    {
+      "from": "src/inference/generated/asr_pb2.py",
+      "to": "python/generated/asr_pb2.py"
+    },
+    {
+      "from": "src/inference/generated/asr_pb2_grpc.py",
+      "to": "python/generated/asr_pb2_grpc.py"
+    },
+    {
+      "from": "src/inference/generated/avatar_pb2.py",
+      "to": "python/generated/avatar_pb2.py"
+    },
+    {
+      "from": "src/inference/generated/avatar_pb2_grpc.py",
+      "to": "python/generated/avatar_pb2_grpc.py"
+    },
+    {
+      "from": "src/inference/generated/common_pb2.py",
+      "to": "python/generated/common_pb2.py"
+    },
+    {
+      "from": "src/inference/generated/common_pb2_grpc.py",
+      "to": "python/generated/common_pb2_grpc.py"
+    },
+    {
+      "from": "src/inference/generated/llm_pb2.py",
+      "to": "python/generated/llm_pb2.py"
+    },
+    {
+      "from": "src/inference/generated/llm_pb2_grpc.py",
+      "to": "python/generated/llm_pb2_grpc.py"
+    },
+    {
+      "from": "src/inference/generated/rag_pb2.py",
+      "to": "python/generated/rag_pb2.py"
+    },
+    {
+      "from": "src/inference/generated/rag_grpc.pb.py",
+      "to": "python/generated/rag_grpc.pb.py"
+    },
+    {
+      "from": "src/inference/generated/tts_pb2.py",
+      "to": "python/generated/tts_pb2.py"
+    },
+    {
+      "from": "src/inference/generated/tts_grpc.pb.py",
+      "to": "python/generated/tts_grpc.pb.py"
+    },
+    {
+      "from": "src/inference/generated/voice_llm_pb2.py",
+      "to": "python/generated/voice_llm_pb2.py"
+    },
+    {
+      "from": "src/inference/generated/voice_llm_grpc.pb.py",
+      "to": "python/generated/voice_llm_grpc.pb.py"
+    }
+  ],
+  "env_required": []
+}

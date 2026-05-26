@@ -1,0 +1,59 @@
+{
+  "$schema": "https://capsule-registry.pages.dev/schemas/install.v1.json",
+  "files": [
+    {
+      "from": "src/server/cmd/livekit_silence_user/main.go",
+      "to": "cmd/livekit_silence_user/main.go"
+    },
+    {
+      "from": "src/server/internal/direct/audio_delay_test.go",
+      "to": "internal/direct/audio_delay_test.go"
+    },
+    {
+      "from": "src/server/internal/direct/pacing_test.go",
+      "to": "internal/direct/pacing_test.go"
+    },
+    {
+      "from": "src/server/internal/direct/peer.go",
+      "to": "internal/direct/peer.go"
+    },
+    {
+      "from": "src/server/internal/direct/rtp_gap.go",
+      "to": "internal/direct/rtp_gap.go"
+    },
+    {
+      "from": "src/server/internal/direct/rtp_gap_test.go",
+      "to": "internal/direct/rtp_gap_test.go"
+    },
+    {
+      "from": "src/server/internal/direct/turn.go",
+      "to": "internal/direct/turn.go"
+    },
+    {
+      "from": "src/server/internal/direct/webrtcapi.go",
+      "to": "internal/direct/webrtcapi.go"
+    },
+    {
+      "from": "src/server/internal/mediapeer/mediapeer.go",
+      "to": "internal/mediapeer/mediapeer.go"
+    },
+    {
+      "from": "src/server/internal/mediapeer/segment.go",
+      "to": "internal/mediapeer/segment.go"
+    },
+    {
+      "from": "src/server/internal/mediapeer/segment_test.go",
+      "to": "internal/mediapeer/segment_test.go"
+    },
+    {
+      "from": "src/server/internal/mediapeer/vp8_segment_test.go",
+      "to": "internal/mediapeer/vp8_segment_test.go"
+    }
+  ],
+  "env_required": [
+    "ICE_PUBLIC_IP",
+    "TURN_PORT",
+    "TURN_USERNAME",
+    "TURN_PASSWORD"
+  ]
+}

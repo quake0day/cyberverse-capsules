@@ -1,0 +1,22 @@
+{
+  "$schema": "https://capsule-registry.pages.dev/schemas/install.v1.json",
+  "files": [
+    {
+      "from": "src/inference/plugins/tts/__init__.py",
+      "to": "plugins/tts/__init__.py"
+    },
+    {
+      "from": "src/inference/plugins/tts/base.py",
+      "to": "plugins/tts/base.py"
+    },
+    {
+      "from": "src/inference/plugins/tts/openai_tts_plugin.py",
+      "to": "plugins/tts/openai_tts_plugin.py"
+    },
+    {
+      "from": "src/inference/plugins/tts/qwen_tts_plugin.py",
+      "to": "plugins/tts/qwen_tts_plugin.py"
+    }
+  ],
+  "env_required": []
+}

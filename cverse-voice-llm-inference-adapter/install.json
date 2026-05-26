@@ -1,0 +1,74 @@
+{
+  "$schema": "https://capsule-registry.pages.dev/schemas/install.v1.json",
+  "files": [
+    {
+      "from": "src/inference/plugins/voice_llm/__init__.py",
+      "to": "plugins/voice_llm/__init__.py"
+    },
+    {
+      "from": "src/inference/plugins/voice_llm/base.py",
+      "to": "plugins/voice_llm/base.py"
+    },
+    {
+      "from": "src/inference/plugins/voice_llm/doubao_config.py",
+      "to": "plugins/voice_llm/doubao_config.py"
+    },
+    {
+      "from": "src/inference/plugins/voice_llm/doubao_protocol.py",
+      "to": "plugins/voice_llm/doubao_protocol.py"
+    },
+    {
+      "from": "src/inference/plugins/voice_llm/doubao_realtime.py",
+      "to": "plugins/voice_llm/doubao_realtime.py"
+    },
+    {
+      "from": "src/inference/plugins/voice_llm/persona/__init__.py",
+      "to": "plugins/voice_llm/persona/__init__.py"
+    },
+    {
+      "from": "src/inference/plugins/voice_llm/persona/i18n.py",
+      "to": "plugins/voice_llm/persona/i18n.py"
+    },
+    {
+      "from": "src/inference/plugins/voice_llm/persona/llm.py",
+      "to": "plugins/voice_llm/persona/llm.py"
+    },
+    {
+      "from": "src/inference/plugins/voice_llm/persona/runtime.py",
+      "to": "plugins/voice_llm/persona/runtime.py"
+    },
+    {
+      "from": "src/inference/plugins/voice_llm/persona/schemas.py",
+      "to": "plugins/voice_llm/persona/schemas.py"
+    },
+    {
+      "from": "src/inference/plugins/voice_llm/persona/subagents/__init__.py",
+      "to": "plugins/voice_llm/persona/subagents/__init__.py"
+    },
+    {
+      "from": "src/inference/plugins/voice_llm/persona/subagents/agent.py",
+      "to": "plugins/voice_llm/persona/subagents/agent.py"
+    },
+    {
+      "from": "src/inference/plugins/voice_llm/persona/subagents/default_tools.py",
+      "to": "plugins/voice_llm/persona/subagents/default_tools.py"
+    },
+    {
+      "from": "src/inference/plugins/voice_llm/persona/supervisor.py",
+      "to": "plugins/voice_llm/persona/supervisor.py"
+    },
+    {
+      "from": "src/inference/plugins/voice_llm/persona/tools.py",
+      "to": "plugins/voice_llm/persona/tools.py"
+    },
+    {
+      "from": "src/inference/plugins/voice_llm/persona_agent.py",
+      "to": "plugins/voice_llm/persona_agent.py"
+    },
+    {
+      "from": "src/inference/plugins/voice_llm/qwen_omni_realtime.py",
+      "to": "plugins/voice_llm/qwen_omni_realtime.py"
+    }
+  ],
+  "env_required": []
+}

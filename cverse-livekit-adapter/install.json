@@ -1,0 +1,46 @@
+{
+  "$schema": "https://capsule-registry.pages.dev/schemas/install.v1.json",
+  "files": [
+    {
+      "from": "src/server/internal/livekit/bot.go",
+      "to": "internal/livekit/bot.go"
+    },
+    {
+      "from": "src/server/internal/livekit/room_manager.go",
+      "to": "internal/livekit/room_manager.go"
+    },
+    {
+      "from": "src/server/internal/livekit/token.go",
+      "to": "internal/livekit/token.go"
+    },
+    {
+      "from": "src/server/internal/livekit/token_test.go",
+      "to": "internal/livekit/token_test.go"
+    },
+    {
+      "from": "src/server/internal/livekit/vp8_chunk.go",
+      "to": "internal/livekit/vp8_chunk.go"
+    },
+    {
+      "from": "src/server/internal/livekit/vp8_chunk_test.go",
+      "to": "internal/livekit/vp8_chunk_test.go"
+    },
+    {
+      "from": "src/server/stubs/livekit/media-sdk/go.mod",
+      "to": "stubs/livekit/media-sdk/go.mod"
+    },
+    {
+      "from": "src/server/stubs/livekit/protocol/go.mod",
+      "to": "stubs/livekit/protocol/go.mod"
+    },
+    {
+      "from": "src/server/stubs/livekit/server-sdk-go-v2/go.mod",
+      "to": "stubs/livekit/server-sdk-go-v2/go.mod"
+    }
+  ],
+  "env_required": [
+    "LIVEKIT_API_KEY",
+    "LIVEKIT_API_SECRET",
+    "LIVEKIT_WS_URL"
+  ]
+}
