@@ -47,7 +47,7 @@ flash_head = [
     "imageio-ffmpeg",
     "scikit-image",
     "loguru",
-    "gradio==5.50.0",
+    "gradio==6.15.1",
     "xfuser==0.4.5",
     "pyloudnorm",
     "decord",
